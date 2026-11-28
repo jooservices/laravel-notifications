@@ -36,7 +36,8 @@ Composer package: `jooservices/laravel-notifications` — current line: **v1.0.1
 
 - PHP `^8.5`
 - Laravel / Illuminate `^12|^13`
-- Extensions: `curl` (for Telegram/Slack HTTP)
+- Extensions: `curl` (for Telegram/Slack HTTP); `mbstring` when Composer selects DTO v4
+- DTO compatibility: `jooservices/dto` ^3.2 or ^4.0; `jooservices/client` ^4.0
 
 ## Installation
 

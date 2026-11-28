@@ -6,10 +6,11 @@ RUN apt-get update \
         git \
         unzip \
         libicu-dev \
+        libonig-dev \
         libzip-dev \
         libcurl4-openssl-dev \
         $PHPIZE_DEPS \
-    && docker-php-ext-install -j$(nproc) intl curl \
+    && docker-php-ext-install -j$(nproc) intl curl mbstring \
     && pecl install pcov \
     && docker-php-ext-enable pcov \
     && apt-get purge -y --auto-remove $PHPIZE_DEPS \

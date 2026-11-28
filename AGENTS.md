@@ -3,7 +3,7 @@
 This file adds project-only rules.
 
 - PHP `^8.5`, Laravel `^12|^13` (illuminate/support, illuminate/mail, illuminate/contracts)
-- Runtime deps: `jooservices/client` ^4, `jooservices/dto` ^3.2, `jooservices/exceptions` ^4
+- Runtime deps: `jooservices/client` ^4, `jooservices/dto` ^3.2 or ^4, `jooservices/exceptions` ^4; DTO v4 requires PHP `mbstring`
 - Scope: **send-only** transport (Telegram, Slack, mail). No queue, templates, debounce, or Log channel
 - Application renders templates and passes pre-rendered `Message` subject/body/(optional) htmlBody
 - Missing channel credentials → skip (fail-open); network/API errors → failed result; other channels continue

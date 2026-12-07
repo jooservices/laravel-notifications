@@ -1061,21 +1061,21 @@
         },
         {
             "name": "jooservices/client",
-            "version": "v4.2.0",
+            "version": "v4.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jooservices/client.git",
-                "reference": "e0103a8a74dd17f1f194b208eaf38aaac64cc5fd"
+                "reference": "ce6fed7e82d9cf4932e0ccc8f16881bbc84fe616"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jooservices/client/zipball/e0103a8a74dd17f1f194b208eaf38aaac64cc5fd",
-                "reference": "e0103a8a74dd17f1f194b208eaf38aaac64cc5fd",
+                "url": "https://api.github.com/repos/jooservices/client/zipball/ce6fed7e82d9cf4932e0ccc8f16881bbc84fe616",
+                "reference": "ce6fed7e82d9cf4932e0ccc8f16881bbc84fe616",
                 "shasum": ""
             },
             "require": {
                 "ext-curl": "*",
-                "jooservices/dto": "^3.0",
+                "jooservices/dto": "^3.0 || ^4.0",
                 "nyholm/psr7": "^1.8",
                 "php": ">=8.5",
                 "psr/http-client": "^1.0",
@@ -1084,10 +1084,12 @@
             },
             "require-dev": {
                 "captainhook/captainhook": "^5.23",
+                "fakerphp/faker": "^1.24",
                 "friendsofphp/php-cs-fixer": "^3.65",
+                "guzzlehttp/guzzle": "^8.6",
                 "laravel/pint": "^1.18",
                 "phpbench/phpbench": "^1.6",
-                "phpmd/phpmd": "^2.15",
+                "phpmd/phpmd": "^3.0",
                 "phpstan/phpstan": "^2.1",
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
@@ -1113,9 +1115,9 @@
             "description": "PSR-18 HTTP client with JOOservices developer experience.",
             "support": {
                 "issues": "https://github.com/jooservices/client/issues",
-                "source": "https://github.com/jooservices/client/tree/v4.2.0"
+                "source": "https://github.com/jooservices/client/tree/v4.6.0"
             },
-            "time": "2026-08-28T19:59:26+00:00"
+            "time": "2026-11-29T16:39:10+00:00"
         },
         {
             "name": "jooservices/dto",
@@ -2612,16 +2614,16 @@
         },
         {
             "name": "nyholm/psr7",
-            "version": "1.8.2",
+            "version": "1.8.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Nyholm/psr7.git",
-                "reference": "a71f2b11690f4b24d099d6b16690a90ae14fc6f3"
+                "reference": "26c1581611614447a5ff753a450390a23f3e323e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Nyholm/psr7/zipball/a71f2b11690f4b24d099d6b16690a90ae14fc6f3",
-                "reference": "a71f2b11690f4b24d099d6b16690a90ae14fc6f3",
+                "url": "https://api.github.com/repos/Nyholm/psr7/zipball/26c1581611614447a5ff753a450390a23f3e323e",
+                "reference": "26c1581611614447a5ff753a450390a23f3e323e",
                 "shasum": ""
             },
             "require": {
@@ -2674,7 +2676,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Nyholm/psr7/issues",
-                "source": "https://github.com/Nyholm/psr7/tree/1.8.2"
+                "source": "https://github.com/Nyholm/psr7/tree/1.8.3"
             },
             "funding": [
                 {
@@ -2686,7 +2688,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-09-09T07:06:30+00:00"
+            "time": "2026-11-26T08:19:16+00:00"
         },
         {
             "name": "phpoption/phpoption",

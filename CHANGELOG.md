@@ -6,9 +6,12 @@ versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-17
+
 ### Changed
 
 - Support `jooservices/dto` v4 alongside v3.2 without changing notification APIs. DTO v4 requires PHP `mbstring`.
+- Update Symfony and Guzzle in the lockfile to clear Composer security advisories.
 
 ## [1.0.1] - 2026-09-19
 

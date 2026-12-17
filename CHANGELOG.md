@@ -6,6 +6,10 @@ versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Support `jooservices/dto` v4 alongside v3.2 without changing notification APIs. DTO v4 requires PHP `mbstring`.
+
 ## [1.0.1] - 2026-09-19
 
 ### Fixed

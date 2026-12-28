@@ -6,6 +6,10 @@ versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- Update the development lockfile to clear 6 Composer security advisories in `egulias/email-validator`, `league/commonmark`, `nesbot/carbon`. Package constraints are unchanged.
+
 ## [1.1.0] - 2026-12-17
 
 ### Changed
